@@ -1,0 +1,11 @@
+
+Conflict_ID,Conflict_Type,Description,Example,Category
+C01,Geometric Conflict,Difference in parcel boundary or shape,Two maps show different parcel boundaries,Spatial
+C02,Area Conflict,Difference in recorded parcel area,500 sqm versus 550 sqm,Attribute
+C03,Identifier Conflict,Different parcel identification numbers,P101 versus P110,Identity
+C04,Attribute Conflict,Difference in parcel information,Different land use classifications,Attribute
+C05,Temporal Conflict,Records updated at different times,Old map and updated register,Temporal
+C06,Missing Data,Required parcel information is absent,Missing parcel area,Completeness
+C07,Duplicate Conflict,Same parcel appears multiple times,Repeated parcel record,Data Quality
+C08,Coordinate System Conflict,Inconsistent spatial reference information,Incorrect CRS alignment,Spatial
+C09,Topological Conflict,Invalid spatial relationships,Unintended gaps or overlaps,Spatial
