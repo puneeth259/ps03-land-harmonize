@@ -1,0 +1,3806 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic_cadastral_parcels",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P001",
+        "survey_no": "101",
+        "plot_no": "PL-001",
+        "recorded_area_sqm": 457,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.8280063
+            ],
+            [
+              78.03721230000001,
+              15.8280063
+            ],
+            [
+              78.03721230000001,
+              15.828173699999999
+            ],
+            [
+              78.0370077,
+              15.828173699999999
+            ],
+            [
+              78.0370077,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P002",
+        "survey_no": "102",
+        "plot_no": "PL-002",
+        "recorded_area_sqm": 494,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.8280063
+            ],
+            [
+              78.0374323,
+              15.8280063
+            ],
+            [
+              78.0374323,
+              15.828173699999999
+            ],
+            [
+              78.0372277,
+              15.828173699999999
+            ],
+            [
+              78.0372277,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P003",
+        "survey_no": "103",
+        "plot_no": "PL-003",
+        "recorded_area_sqm": 531,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.8280063
+            ],
+            [
+              78.0376523,
+              15.8280063
+            ],
+            [
+              78.0376523,
+              15.828173699999999
+            ],
+            [
+              78.0374477,
+              15.828173699999999
+            ],
+            [
+              78.0374477,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P004",
+        "survey_no": "104",
+        "plot_no": "PL-004",
+        "recorded_area_sqm": 568,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.8280063
+            ],
+            [
+              78.0378723,
+              15.8280063
+            ],
+            [
+              78.0378723,
+              15.828173699999999
+            ],
+            [
+              78.0376677,
+              15.828173699999999
+            ],
+            [
+              78.0376677,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P005",
+        "survey_no": "105",
+        "plot_no": "PL-005",
+        "recorded_area_sqm": 605,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.8280063
+            ],
+            [
+              78.0380923,
+              15.8280063
+            ],
+            [
+              78.0380923,
+              15.828173699999999
+            ],
+            [
+              78.0378877,
+              15.828173699999999
+            ],
+            [
+              78.0378877,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P006",
+        "survey_no": "106",
+        "plot_no": "PL-006",
+        "recorded_area_sqm": 642,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.8280063
+            ],
+            [
+              78.03831230000002,
+              15.8280063
+            ],
+            [
+              78.03831230000002,
+              15.828173699999999
+            ],
+            [
+              78.0381077,
+              15.828173699999999
+            ],
+            [
+              78.0381077,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P007",
+        "survey_no": "107",
+        "plot_no": "PL-007",
+        "recorded_area_sqm": 679,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.8280063
+            ],
+            [
+              78.03853230000001,
+              15.8280063
+            ],
+            [
+              78.03853230000001,
+              15.828173699999999
+            ],
+            [
+              78.03832770000001,
+              15.828173699999999
+            ],
+            [
+              78.03832770000001,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P008",
+        "survey_no": "108",
+        "plot_no": "PL-008",
+        "recorded_area_sqm": 436,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.8280063
+            ],
+            [
+              78.03875230000001,
+              15.8280063
+            ],
+            [
+              78.03875230000001,
+              15.828173699999999
+            ],
+            [
+              78.03854770000001,
+              15.828173699999999
+            ],
+            [
+              78.03854770000001,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P009",
+        "survey_no": "109",
+        "plot_no": "PL-009",
+        "recorded_area_sqm": 473,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.8280063
+            ],
+            [
+              78.03897230000001,
+              15.8280063
+            ],
+            [
+              78.03897230000001,
+              15.828173699999999
+            ],
+            [
+              78.03876770000001,
+              15.828173699999999
+            ],
+            [
+              78.03876770000001,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P010",
+        "survey_no": "110",
+        "plot_no": "PL-010",
+        "recorded_area_sqm": 510,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.8280063
+            ],
+            [
+              78.03919230000001,
+              15.8280063
+            ],
+            [
+              78.03919230000001,
+              15.828173699999999
+            ],
+            [
+              78.0389877,
+              15.828173699999999
+            ],
+            [
+              78.0389877,
+              15.8280063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P011",
+        "survey_no": "111",
+        "plot_no": "PL-011",
+        "recorded_area_sqm": 547,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.8281863
+            ],
+            [
+              78.03721230000001,
+              15.8281863
+            ],
+            [
+              78.03721230000001,
+              15.8283537
+            ],
+            [
+              78.0370077,
+              15.8283537
+            ],
+            [
+              78.0370077,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P012",
+        "survey_no": "112",
+        "plot_no": "PL-012",
+        "recorded_area_sqm": 584,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.8281863
+            ],
+            [
+              78.0374323,
+              15.8281863
+            ],
+            [
+              78.0374323,
+              15.8283537
+            ],
+            [
+              78.0372277,
+              15.8283537
+            ],
+            [
+              78.0372277,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P013",
+        "survey_no": "113",
+        "plot_no": "PL-013",
+        "recorded_area_sqm": 621,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.8281863
+            ],
+            [
+              78.0376523,
+              15.8281863
+            ],
+            [
+              78.0376523,
+              15.8283537
+            ],
+            [
+              78.0374477,
+              15.8283537
+            ],
+            [
+              78.0374477,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P014",
+        "survey_no": "114",
+        "plot_no": "PL-014",
+        "recorded_area_sqm": 658,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.8281863
+            ],
+            [
+              78.0378723,
+              15.8281863
+            ],
+            [
+              78.0378723,
+              15.8283537
+            ],
+            [
+              78.0376677,
+              15.8283537
+            ],
+            [
+              78.0376677,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P015",
+        "survey_no": "115",
+        "plot_no": "PL-015",
+        "recorded_area_sqm": 695,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.8281863
+            ],
+            [
+              78.0380923,
+              15.8281863
+            ],
+            [
+              78.0380923,
+              15.8283537
+            ],
+            [
+              78.0378877,
+              15.8283537
+            ],
+            [
+              78.0378877,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P016",
+        "survey_no": "116",
+        "plot_no": "PL-016",
+        "recorded_area_sqm": 452,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.8281863
+            ],
+            [
+              78.03831230000002,
+              15.8281863
+            ],
+            [
+              78.03831230000002,
+              15.8283537
+            ],
+            [
+              78.0381077,
+              15.8283537
+            ],
+            [
+              78.0381077,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P017",
+        "survey_no": "117",
+        "plot_no": "PL-017",
+        "recorded_area_sqm": 489,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.8281863
+            ],
+            [
+              78.03853230000001,
+              15.8281863
+            ],
+            [
+              78.03853230000001,
+              15.8283537
+            ],
+            [
+              78.03832770000001,
+              15.8283537
+            ],
+            [
+              78.03832770000001,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P018",
+        "survey_no": "118",
+        "plot_no": "PL-018",
+        "recorded_area_sqm": 526,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.8281863
+            ],
+            [
+              78.03875230000001,
+              15.8281863
+            ],
+            [
+              78.03875230000001,
+              15.8283537
+            ],
+            [
+              78.03854770000001,
+              15.8283537
+            ],
+            [
+              78.03854770000001,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P019",
+        "survey_no": "119",
+        "plot_no": "PL-019",
+        "recorded_area_sqm": 563,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.8281863
+            ],
+            [
+              78.03897230000001,
+              15.8281863
+            ],
+            [
+              78.03897230000001,
+              15.8283537
+            ],
+            [
+              78.03876770000001,
+              15.8283537
+            ],
+            [
+              78.03876770000001,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P020",
+        "survey_no": "120",
+        "plot_no": "PL-020",
+        "recorded_area_sqm": 600,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.8281863
+            ],
+            [
+              78.03919230000001,
+              15.8281863
+            ],
+            [
+              78.03919230000001,
+              15.8283537
+            ],
+            [
+              78.0389877,
+              15.8283537
+            ],
+            [
+              78.0389877,
+              15.8281863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P021",
+        "survey_no": "121",
+        "plot_no": "PL-021",
+        "recorded_area_sqm": 637,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.8283663
+            ],
+            [
+              78.03721230000001,
+              15.8283663
+            ],
+            [
+              78.03721230000001,
+              15.8285337
+            ],
+            [
+              78.0370077,
+              15.8285337
+            ],
+            [
+              78.0370077,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P022",
+        "survey_no": "122",
+        "plot_no": "PL-022",
+        "recorded_area_sqm": 674,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.8283663
+            ],
+            [
+              78.0374323,
+              15.8283663
+            ],
+            [
+              78.0374323,
+              15.8285337
+            ],
+            [
+              78.0372277,
+              15.8285337
+            ],
+            [
+              78.0372277,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P023",
+        "survey_no": "123",
+        "plot_no": "PL-023",
+        "recorded_area_sqm": 431,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.8283663
+            ],
+            [
+              78.0376523,
+              15.8283663
+            ],
+            [
+              78.0376523,
+              15.8285337
+            ],
+            [
+              78.0374477,
+              15.8285337
+            ],
+            [
+              78.0374477,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P024",
+        "survey_no": "124",
+        "plot_no": "PL-024",
+        "recorded_area_sqm": 468,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.8283663
+            ],
+            [
+              78.0378723,
+              15.8283663
+            ],
+            [
+              78.0378723,
+              15.8285337
+            ],
+            [
+              78.0376677,
+              15.8285337
+            ],
+            [
+              78.0376677,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P025",
+        "survey_no": "125",
+        "plot_no": "PL-025",
+        "recorded_area_sqm": 505,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.8283663
+            ],
+            [
+              78.0380923,
+              15.8283663
+            ],
+            [
+              78.0380923,
+              15.8285337
+            ],
+            [
+              78.0378877,
+              15.8285337
+            ],
+            [
+              78.0378877,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P026",
+        "survey_no": "126",
+        "plot_no": "PL-026",
+        "recorded_area_sqm": 542,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.8283663
+            ],
+            [
+              78.03831230000002,
+              15.8283663
+            ],
+            [
+              78.03831230000002,
+              15.8285337
+            ],
+            [
+              78.0381077,
+              15.8285337
+            ],
+            [
+              78.0381077,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P027",
+        "survey_no": "127",
+        "plot_no": "PL-027",
+        "recorded_area_sqm": 579,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.8283663
+            ],
+            [
+              78.03853230000001,
+              15.8283663
+            ],
+            [
+              78.03853230000001,
+              15.8285337
+            ],
+            [
+              78.03832770000001,
+              15.8285337
+            ],
+            [
+              78.03832770000001,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P028",
+        "survey_no": "128",
+        "plot_no": "PL-028",
+        "recorded_area_sqm": 616,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.8283663
+            ],
+            [
+              78.03875230000001,
+              15.8283663
+            ],
+            [
+              78.03875230000001,
+              15.8285337
+            ],
+            [
+              78.03854770000001,
+              15.8285337
+            ],
+            [
+              78.03854770000001,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P029",
+        "survey_no": "129",
+        "plot_no": "PL-029",
+        "recorded_area_sqm": 653,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.8283663
+            ],
+            [
+              78.03897230000001,
+              15.8283663
+            ],
+            [
+              78.03897230000001,
+              15.8285337
+            ],
+            [
+              78.03876770000001,
+              15.8285337
+            ],
+            [
+              78.03876770000001,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P030",
+        "survey_no": "130",
+        "plot_no": "PL-030",
+        "recorded_area_sqm": 690,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.8283663
+            ],
+            [
+              78.03919230000001,
+              15.8283663
+            ],
+            [
+              78.03919230000001,
+              15.8285337
+            ],
+            [
+              78.0389877,
+              15.8285337
+            ],
+            [
+              78.0389877,
+              15.8283663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P031",
+        "survey_no": "131",
+        "plot_no": "PL-031",
+        "recorded_area_sqm": 447,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.828546300000001
+            ],
+            [
+              78.03721230000001,
+              15.828546300000001
+            ],
+            [
+              78.03721230000001,
+              15.828713699999998
+            ],
+            [
+              78.0370077,
+              15.828713699999998
+            ],
+            [
+              78.0370077,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P032",
+        "survey_no": "132",
+        "plot_no": "PL-032",
+        "recorded_area_sqm": 484,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.828546300000001
+            ],
+            [
+              78.0374323,
+              15.828546300000001
+            ],
+            [
+              78.0374323,
+              15.828713699999998
+            ],
+            [
+              78.0372277,
+              15.828713699999998
+            ],
+            [
+              78.0372277,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P033",
+        "survey_no": "133",
+        "plot_no": "PL-033",
+        "recorded_area_sqm": 521,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.828546300000001
+            ],
+            [
+              78.0376523,
+              15.828546300000001
+            ],
+            [
+              78.0376523,
+              15.828713699999998
+            ],
+            [
+              78.0374477,
+              15.828713699999998
+            ],
+            [
+              78.0374477,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P034",
+        "survey_no": "134",
+        "plot_no": "PL-034",
+        "recorded_area_sqm": 558,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.828546300000001
+            ],
+            [
+              78.0378723,
+              15.828546300000001
+            ],
+            [
+              78.0378723,
+              15.828713699999998
+            ],
+            [
+              78.0376677,
+              15.828713699999998
+            ],
+            [
+              78.0376677,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P035",
+        "survey_no": "135",
+        "plot_no": "PL-035",
+        "recorded_area_sqm": 595,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.828546300000001
+            ],
+            [
+              78.0380923,
+              15.828546300000001
+            ],
+            [
+              78.0380923,
+              15.828713699999998
+            ],
+            [
+              78.0378877,
+              15.828713699999998
+            ],
+            [
+              78.0378877,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P036",
+        "survey_no": "136",
+        "plot_no": "PL-036",
+        "recorded_area_sqm": 632,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.828546300000001
+            ],
+            [
+              78.03831230000002,
+              15.828546300000001
+            ],
+            [
+              78.03831230000002,
+              15.828713699999998
+            ],
+            [
+              78.0381077,
+              15.828713699999998
+            ],
+            [
+              78.0381077,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P037",
+        "survey_no": "137",
+        "plot_no": "PL-037",
+        "recorded_area_sqm": 669,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.828546300000001
+            ],
+            [
+              78.03853230000001,
+              15.828546300000001
+            ],
+            [
+              78.03853230000001,
+              15.828713699999998
+            ],
+            [
+              78.03832770000001,
+              15.828713699999998
+            ],
+            [
+              78.03832770000001,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P038",
+        "survey_no": "138",
+        "plot_no": "PL-038",
+        "recorded_area_sqm": 426,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.828546300000001
+            ],
+            [
+              78.03875230000001,
+              15.828546300000001
+            ],
+            [
+              78.03875230000001,
+              15.828713699999998
+            ],
+            [
+              78.03854770000001,
+              15.828713699999998
+            ],
+            [
+              78.03854770000001,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P039",
+        "survey_no": "139",
+        "plot_no": "PL-039",
+        "recorded_area_sqm": 463,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.828546300000001
+            ],
+            [
+              78.03897230000001,
+              15.828546300000001
+            ],
+            [
+              78.03897230000001,
+              15.828713699999998
+            ],
+            [
+              78.03876770000001,
+              15.828713699999998
+            ],
+            [
+              78.03876770000001,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P040",
+        "survey_no": "140",
+        "plot_no": "PL-040",
+        "recorded_area_sqm": 500,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.828546300000001
+            ],
+            [
+              78.03919230000001,
+              15.828546300000001
+            ],
+            [
+              78.03919230000001,
+              15.828713699999998
+            ],
+            [
+              78.0389877,
+              15.828713699999998
+            ],
+            [
+              78.0389877,
+              15.828546300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P041",
+        "survey_no": "141",
+        "plot_no": "PL-041",
+        "recorded_area_sqm": 537,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.8287263
+            ],
+            [
+              78.03721230000001,
+              15.8287263
+            ],
+            [
+              78.03721230000001,
+              15.828893699999998
+            ],
+            [
+              78.0370077,
+              15.828893699999998
+            ],
+            [
+              78.0370077,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P042",
+        "survey_no": "142",
+        "plot_no": "PL-042",
+        "recorded_area_sqm": 574,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.8287263
+            ],
+            [
+              78.0374323,
+              15.8287263
+            ],
+            [
+              78.0374323,
+              15.828893699999998
+            ],
+            [
+              78.0372277,
+              15.828893699999998
+            ],
+            [
+              78.0372277,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P043",
+        "survey_no": "143",
+        "plot_no": "PL-043",
+        "recorded_area_sqm": 611,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.8287263
+            ],
+            [
+              78.0376523,
+              15.8287263
+            ],
+            [
+              78.0376523,
+              15.828893699999998
+            ],
+            [
+              78.0374477,
+              15.828893699999998
+            ],
+            [
+              78.0374477,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P044",
+        "survey_no": "144",
+        "plot_no": "PL-044",
+        "recorded_area_sqm": 648,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.8287263
+            ],
+            [
+              78.0378723,
+              15.8287263
+            ],
+            [
+              78.0378723,
+              15.828893699999998
+            ],
+            [
+              78.0376677,
+              15.828893699999998
+            ],
+            [
+              78.0376677,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P045",
+        "survey_no": "145",
+        "plot_no": "PL-045",
+        "recorded_area_sqm": 685,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.8287263
+            ],
+            [
+              78.0380923,
+              15.8287263
+            ],
+            [
+              78.0380923,
+              15.828893699999998
+            ],
+            [
+              78.0378877,
+              15.828893699999998
+            ],
+            [
+              78.0378877,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P046",
+        "survey_no": "146",
+        "plot_no": "PL-046",
+        "recorded_area_sqm": 442,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.8287263
+            ],
+            [
+              78.03831230000002,
+              15.8287263
+            ],
+            [
+              78.03831230000002,
+              15.828893699999998
+            ],
+            [
+              78.0381077,
+              15.828893699999998
+            ],
+            [
+              78.0381077,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P047",
+        "survey_no": "147",
+        "plot_no": "PL-047",
+        "recorded_area_sqm": 479,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.8287263
+            ],
+            [
+              78.03853230000001,
+              15.8287263
+            ],
+            [
+              78.03853230000001,
+              15.828893699999998
+            ],
+            [
+              78.03832770000001,
+              15.828893699999998
+            ],
+            [
+              78.03832770000001,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P048",
+        "survey_no": "148",
+        "plot_no": "PL-048",
+        "recorded_area_sqm": 516,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.8287263
+            ],
+            [
+              78.03875230000001,
+              15.8287263
+            ],
+            [
+              78.03875230000001,
+              15.828893699999998
+            ],
+            [
+              78.03854770000001,
+              15.828893699999998
+            ],
+            [
+              78.03854770000001,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P049",
+        "survey_no": "149",
+        "plot_no": "PL-049",
+        "recorded_area_sqm": 553,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.8287263
+            ],
+            [
+              78.03897230000001,
+              15.8287263
+            ],
+            [
+              78.03897230000001,
+              15.828893699999998
+            ],
+            [
+              78.03876770000001,
+              15.828893699999998
+            ],
+            [
+              78.03876770000001,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P050",
+        "survey_no": "150",
+        "plot_no": "PL-050",
+        "recorded_area_sqm": 590,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.8287263
+            ],
+            [
+              78.03919230000001,
+              15.8287263
+            ],
+            [
+              78.03919230000001,
+              15.828893699999998
+            ],
+            [
+              78.0389877,
+              15.828893699999998
+            ],
+            [
+              78.0389877,
+              15.8287263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P051",
+        "survey_no": "151",
+        "plot_no": "PL-051",
+        "recorded_area_sqm": 627,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.8289063
+            ],
+            [
+              78.03721230000001,
+              15.8289063
+            ],
+            [
+              78.03721230000001,
+              15.829073699999999
+            ],
+            [
+              78.0370077,
+              15.829073699999999
+            ],
+            [
+              78.0370077,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P052",
+        "survey_no": "152",
+        "plot_no": "PL-052",
+        "recorded_area_sqm": 664,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.8289063
+            ],
+            [
+              78.0374323,
+              15.8289063
+            ],
+            [
+              78.0374323,
+              15.829073699999999
+            ],
+            [
+              78.0372277,
+              15.829073699999999
+            ],
+            [
+              78.0372277,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P053",
+        "survey_no": "153",
+        "plot_no": "PL-053",
+        "recorded_area_sqm": 421,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.8289063
+            ],
+            [
+              78.0376523,
+              15.8289063
+            ],
+            [
+              78.0376523,
+              15.829073699999999
+            ],
+            [
+              78.0374477,
+              15.829073699999999
+            ],
+            [
+              78.0374477,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P054",
+        "survey_no": "154",
+        "plot_no": "PL-054",
+        "recorded_area_sqm": 458,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.8289063
+            ],
+            [
+              78.0378723,
+              15.8289063
+            ],
+            [
+              78.0378723,
+              15.829073699999999
+            ],
+            [
+              78.0376677,
+              15.829073699999999
+            ],
+            [
+              78.0376677,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P055",
+        "survey_no": "155",
+        "plot_no": "PL-055",
+        "recorded_area_sqm": 495,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.8289063
+            ],
+            [
+              78.0380923,
+              15.8289063
+            ],
+            [
+              78.0380923,
+              15.829073699999999
+            ],
+            [
+              78.0378877,
+              15.829073699999999
+            ],
+            [
+              78.0378877,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P056",
+        "survey_no": "156",
+        "plot_no": "PL-056",
+        "recorded_area_sqm": 532,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.8289063
+            ],
+            [
+              78.03831230000002,
+              15.8289063
+            ],
+            [
+              78.03831230000002,
+              15.829073699999999
+            ],
+            [
+              78.0381077,
+              15.829073699999999
+            ],
+            [
+              78.0381077,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P057",
+        "survey_no": "157",
+        "plot_no": "PL-057",
+        "recorded_area_sqm": 569,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.8289063
+            ],
+            [
+              78.03853230000001,
+              15.8289063
+            ],
+            [
+              78.03853230000001,
+              15.829073699999999
+            ],
+            [
+              78.03832770000001,
+              15.829073699999999
+            ],
+            [
+              78.03832770000001,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P058",
+        "survey_no": "158",
+        "plot_no": "PL-058",
+        "recorded_area_sqm": 606,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.8289063
+            ],
+            [
+              78.03875230000001,
+              15.8289063
+            ],
+            [
+              78.03875230000001,
+              15.829073699999999
+            ],
+            [
+              78.03854770000001,
+              15.829073699999999
+            ],
+            [
+              78.03854770000001,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P059",
+        "survey_no": "159",
+        "plot_no": "PL-059",
+        "recorded_area_sqm": 643,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.8289063
+            ],
+            [
+              78.03897230000001,
+              15.8289063
+            ],
+            [
+              78.03897230000001,
+              15.829073699999999
+            ],
+            [
+              78.03876770000001,
+              15.829073699999999
+            ],
+            [
+              78.03876770000001,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P060",
+        "survey_no": "160",
+        "plot_no": "PL-060",
+        "recorded_area_sqm": 680,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.8289063
+            ],
+            [
+              78.03919230000001,
+              15.8289063
+            ],
+            [
+              78.03919230000001,
+              15.829073699999999
+            ],
+            [
+              78.0389877,
+              15.829073699999999
+            ],
+            [
+              78.0389877,
+              15.8289063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P061",
+        "survey_no": "161",
+        "plot_no": "PL-061",
+        "recorded_area_sqm": 437,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.8290863
+            ],
+            [
+              78.03721230000001,
+              15.8290863
+            ],
+            [
+              78.03721230000001,
+              15.829253699999999
+            ],
+            [
+              78.0370077,
+              15.829253699999999
+            ],
+            [
+              78.0370077,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P062",
+        "survey_no": "162",
+        "plot_no": "PL-062",
+        "recorded_area_sqm": 474,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.8290863
+            ],
+            [
+              78.0374323,
+              15.8290863
+            ],
+            [
+              78.0374323,
+              15.829253699999999
+            ],
+            [
+              78.0372277,
+              15.829253699999999
+            ],
+            [
+              78.0372277,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P063",
+        "survey_no": "163",
+        "plot_no": "PL-063",
+        "recorded_area_sqm": 511,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.8290863
+            ],
+            [
+              78.0376523,
+              15.8290863
+            ],
+            [
+              78.0376523,
+              15.829253699999999
+            ],
+            [
+              78.0374477,
+              15.829253699999999
+            ],
+            [
+              78.0374477,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P064",
+        "survey_no": "164",
+        "plot_no": "PL-064",
+        "recorded_area_sqm": 548,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.8290863
+            ],
+            [
+              78.0378723,
+              15.8290863
+            ],
+            [
+              78.0378723,
+              15.829253699999999
+            ],
+            [
+              78.0376677,
+              15.829253699999999
+            ],
+            [
+              78.0376677,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P065",
+        "survey_no": "165",
+        "plot_no": "PL-065",
+        "recorded_area_sqm": 585,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.8290863
+            ],
+            [
+              78.0380923,
+              15.8290863
+            ],
+            [
+              78.0380923,
+              15.829253699999999
+            ],
+            [
+              78.0378877,
+              15.829253699999999
+            ],
+            [
+              78.0378877,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P066",
+        "survey_no": "166",
+        "plot_no": "PL-066",
+        "recorded_area_sqm": 622,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.8290863
+            ],
+            [
+              78.03831230000002,
+              15.8290863
+            ],
+            [
+              78.03831230000002,
+              15.829253699999999
+            ],
+            [
+              78.0381077,
+              15.829253699999999
+            ],
+            [
+              78.0381077,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P067",
+        "survey_no": "167",
+        "plot_no": "PL-067",
+        "recorded_area_sqm": 659,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.8290863
+            ],
+            [
+              78.03853230000001,
+              15.8290863
+            ],
+            [
+              78.03853230000001,
+              15.829253699999999
+            ],
+            [
+              78.03832770000001,
+              15.829253699999999
+            ],
+            [
+              78.03832770000001,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P068",
+        "survey_no": "168",
+        "plot_no": "PL-068",
+        "recorded_area_sqm": 696,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.8290863
+            ],
+            [
+              78.03875230000001,
+              15.8290863
+            ],
+            [
+              78.03875230000001,
+              15.829253699999999
+            ],
+            [
+              78.03854770000001,
+              15.829253699999999
+            ],
+            [
+              78.03854770000001,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P069",
+        "survey_no": "169",
+        "plot_no": "PL-069",
+        "recorded_area_sqm": 453,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.8290863
+            ],
+            [
+              78.03897230000001,
+              15.8290863
+            ],
+            [
+              78.03897230000001,
+              15.829253699999999
+            ],
+            [
+              78.03876770000001,
+              15.829253699999999
+            ],
+            [
+              78.03876770000001,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P070",
+        "survey_no": "170",
+        "plot_no": "PL-070",
+        "recorded_area_sqm": 490,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.8290863
+            ],
+            [
+              78.03919230000001,
+              15.8290863
+            ],
+            [
+              78.03919230000001,
+              15.829253699999999
+            ],
+            [
+              78.0389877,
+              15.829253699999999
+            ],
+            [
+              78.0389877,
+              15.8290863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P071",
+        "survey_no": "171",
+        "plot_no": "PL-071",
+        "recorded_area_sqm": 527,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.8292663
+            ],
+            [
+              78.03721230000001,
+              15.8292663
+            ],
+            [
+              78.03721230000001,
+              15.8294337
+            ],
+            [
+              78.0370077,
+              15.8294337
+            ],
+            [
+              78.0370077,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P072",
+        "survey_no": "172",
+        "plot_no": "PL-072",
+        "recorded_area_sqm": 564,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.8292663
+            ],
+            [
+              78.0374323,
+              15.8292663
+            ],
+            [
+              78.0374323,
+              15.8294337
+            ],
+            [
+              78.0372277,
+              15.8294337
+            ],
+            [
+              78.0372277,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P073",
+        "survey_no": "173",
+        "plot_no": "PL-073",
+        "recorded_area_sqm": 601,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.8292663
+            ],
+            [
+              78.0376523,
+              15.8292663
+            ],
+            [
+              78.0376523,
+              15.8294337
+            ],
+            [
+              78.0374477,
+              15.8294337
+            ],
+            [
+              78.0374477,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P074",
+        "survey_no": "174",
+        "plot_no": "PL-074",
+        "recorded_area_sqm": 638,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.8292663
+            ],
+            [
+              78.0378723,
+              15.8292663
+            ],
+            [
+              78.0378723,
+              15.8294337
+            ],
+            [
+              78.0376677,
+              15.8294337
+            ],
+            [
+              78.0376677,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P075",
+        "survey_no": "175",
+        "plot_no": "PL-075",
+        "recorded_area_sqm": 675,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.8292663
+            ],
+            [
+              78.0380923,
+              15.8292663
+            ],
+            [
+              78.0380923,
+              15.8294337
+            ],
+            [
+              78.0378877,
+              15.8294337
+            ],
+            [
+              78.0378877,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P076",
+        "survey_no": "176",
+        "plot_no": "PL-076",
+        "recorded_area_sqm": 432,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.8292663
+            ],
+            [
+              78.03831230000002,
+              15.8292663
+            ],
+            [
+              78.03831230000002,
+              15.8294337
+            ],
+            [
+              78.0381077,
+              15.8294337
+            ],
+            [
+              78.0381077,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P077",
+        "survey_no": "177",
+        "plot_no": "PL-077",
+        "recorded_area_sqm": 469,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.8292663
+            ],
+            [
+              78.03853230000001,
+              15.8292663
+            ],
+            [
+              78.03853230000001,
+              15.8294337
+            ],
+            [
+              78.03832770000001,
+              15.8294337
+            ],
+            [
+              78.03832770000001,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P078",
+        "survey_no": "178",
+        "plot_no": "PL-078",
+        "recorded_area_sqm": 506,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.8292663
+            ],
+            [
+              78.03875230000001,
+              15.8292663
+            ],
+            [
+              78.03875230000001,
+              15.8294337
+            ],
+            [
+              78.03854770000001,
+              15.8294337
+            ],
+            [
+              78.03854770000001,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P079",
+        "survey_no": "179",
+        "plot_no": "PL-079",
+        "recorded_area_sqm": 543,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.8292663
+            ],
+            [
+              78.03897230000001,
+              15.8292663
+            ],
+            [
+              78.03897230000001,
+              15.8294337
+            ],
+            [
+              78.03876770000001,
+              15.8294337
+            ],
+            [
+              78.03876770000001,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P080",
+        "survey_no": "180",
+        "plot_no": "PL-080",
+        "recorded_area_sqm": 580,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.8292663
+            ],
+            [
+              78.03919230000001,
+              15.8292663
+            ],
+            [
+              78.03919230000001,
+              15.8294337
+            ],
+            [
+              78.0389877,
+              15.8294337
+            ],
+            [
+              78.0389877,
+              15.8292663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P081",
+        "survey_no": "181",
+        "plot_no": "PL-081",
+        "recorded_area_sqm": 617,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.8294463
+            ],
+            [
+              78.03721230000001,
+              15.8294463
+            ],
+            [
+              78.03721230000001,
+              15.8296137
+            ],
+            [
+              78.0370077,
+              15.8296137
+            ],
+            [
+              78.0370077,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P082",
+        "survey_no": "182",
+        "plot_no": "PL-082",
+        "recorded_area_sqm": 654,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.8294463
+            ],
+            [
+              78.0374323,
+              15.8294463
+            ],
+            [
+              78.0374323,
+              15.8296137
+            ],
+            [
+              78.0372277,
+              15.8296137
+            ],
+            [
+              78.0372277,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P083",
+        "survey_no": "183",
+        "plot_no": "PL-083",
+        "recorded_area_sqm": 691,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.8294463
+            ],
+            [
+              78.0376523,
+              15.8294463
+            ],
+            [
+              78.0376523,
+              15.8296137
+            ],
+            [
+              78.0374477,
+              15.8296137
+            ],
+            [
+              78.0374477,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P084",
+        "survey_no": "184",
+        "plot_no": "PL-084",
+        "recorded_area_sqm": 448,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.8294463
+            ],
+            [
+              78.0378723,
+              15.8294463
+            ],
+            [
+              78.0378723,
+              15.8296137
+            ],
+            [
+              78.0376677,
+              15.8296137
+            ],
+            [
+              78.0376677,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P085",
+        "survey_no": "185",
+        "plot_no": "PL-085",
+        "recorded_area_sqm": 485,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.8294463
+            ],
+            [
+              78.0380923,
+              15.8294463
+            ],
+            [
+              78.0380923,
+              15.8296137
+            ],
+            [
+              78.0378877,
+              15.8296137
+            ],
+            [
+              78.0378877,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P086",
+        "survey_no": "186",
+        "plot_no": "PL-086",
+        "recorded_area_sqm": 522,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.8294463
+            ],
+            [
+              78.03831230000002,
+              15.8294463
+            ],
+            [
+              78.03831230000002,
+              15.8296137
+            ],
+            [
+              78.0381077,
+              15.8296137
+            ],
+            [
+              78.0381077,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P087",
+        "survey_no": "187",
+        "plot_no": "PL-087",
+        "recorded_area_sqm": 559,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.8294463
+            ],
+            [
+              78.03853230000001,
+              15.8294463
+            ],
+            [
+              78.03853230000001,
+              15.8296137
+            ],
+            [
+              78.03832770000001,
+              15.8296137
+            ],
+            [
+              78.03832770000001,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P088",
+        "survey_no": "188",
+        "plot_no": "PL-088",
+        "recorded_area_sqm": 596,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.8294463
+            ],
+            [
+              78.03875230000001,
+              15.8294463
+            ],
+            [
+              78.03875230000001,
+              15.8296137
+            ],
+            [
+              78.03854770000001,
+              15.8296137
+            ],
+            [
+              78.03854770000001,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P089",
+        "survey_no": "189",
+        "plot_no": "PL-089",
+        "recorded_area_sqm": 633,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.8294463
+            ],
+            [
+              78.03897230000001,
+              15.8294463
+            ],
+            [
+              78.03897230000001,
+              15.8296137
+            ],
+            [
+              78.03876770000001,
+              15.8296137
+            ],
+            [
+              78.03876770000001,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P090",
+        "survey_no": "190",
+        "plot_no": "PL-090",
+        "recorded_area_sqm": 670,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.8294463
+            ],
+            [
+              78.03919230000001,
+              15.8294463
+            ],
+            [
+              78.03919230000001,
+              15.8296137
+            ],
+            [
+              78.0389877,
+              15.8296137
+            ],
+            [
+              78.0389877,
+              15.8294463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P091",
+        "survey_no": "191",
+        "plot_no": "PL-091",
+        "recorded_area_sqm": 427,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0370077,
+              15.829626300000001
+            ],
+            [
+              78.03721230000001,
+              15.829626300000001
+            ],
+            [
+              78.03721230000001,
+              15.829793699999998
+            ],
+            [
+              78.0370077,
+              15.829793699999998
+            ],
+            [
+              78.0370077,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P092",
+        "survey_no": "192",
+        "plot_no": "PL-092",
+        "recorded_area_sqm": 464,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0372277,
+              15.829626300000001
+            ],
+            [
+              78.0374323,
+              15.829626300000001
+            ],
+            [
+              78.0374323,
+              15.829793699999998
+            ],
+            [
+              78.0372277,
+              15.829793699999998
+            ],
+            [
+              78.0372277,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P093",
+        "survey_no": "193",
+        "plot_no": "PL-093",
+        "recorded_area_sqm": 501,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0374477,
+              15.829626300000001
+            ],
+            [
+              78.0376523,
+              15.829626300000001
+            ],
+            [
+              78.0376523,
+              15.829793699999998
+            ],
+            [
+              78.0374477,
+              15.829793699999998
+            ],
+            [
+              78.0374477,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P094",
+        "survey_no": "194",
+        "plot_no": "PL-094",
+        "recorded_area_sqm": 538,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0376677,
+              15.829626300000001
+            ],
+            [
+              78.0378723,
+              15.829626300000001
+            ],
+            [
+              78.0378723,
+              15.829793699999998
+            ],
+            [
+              78.0376677,
+              15.829793699999998
+            ],
+            [
+              78.0376677,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P095",
+        "survey_no": "195",
+        "plot_no": "PL-095",
+        "recorded_area_sqm": 575,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0378877,
+              15.829626300000001
+            ],
+            [
+              78.0380923,
+              15.829626300000001
+            ],
+            [
+              78.0380923,
+              15.829793699999998
+            ],
+            [
+              78.0378877,
+              15.829793699999998
+            ],
+            [
+              78.0378877,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P096",
+        "survey_no": "196",
+        "plot_no": "PL-096",
+        "recorded_area_sqm": 612,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0381077,
+              15.829626300000001
+            ],
+            [
+              78.03831230000002,
+              15.829626300000001
+            ],
+            [
+              78.03831230000002,
+              15.829793699999998
+            ],
+            [
+              78.0381077,
+              15.829793699999998
+            ],
+            [
+              78.0381077,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P097",
+        "survey_no": "197",
+        "plot_no": "PL-097",
+        "recorded_area_sqm": 649,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03832770000001,
+              15.829626300000001
+            ],
+            [
+              78.03853230000001,
+              15.829626300000001
+            ],
+            [
+              78.03853230000001,
+              15.829793699999998
+            ],
+            [
+              78.03832770000001,
+              15.829793699999998
+            ],
+            [
+              78.03832770000001,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P098",
+        "survey_no": "198",
+        "plot_no": "PL-098",
+        "recorded_area_sqm": 686,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03854770000001,
+              15.829626300000001
+            ],
+            [
+              78.03875230000001,
+              15.829626300000001
+            ],
+            [
+              78.03875230000001,
+              15.829793699999998
+            ],
+            [
+              78.03854770000001,
+              15.829793699999998
+            ],
+            [
+              78.03854770000001,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P099",
+        "survey_no": "199",
+        "plot_no": "PL-099",
+        "recorded_area_sqm": 443,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03876770000001,
+              15.829626300000001
+            ],
+            [
+              78.03897230000001,
+              15.829626300000001
+            ],
+            [
+              78.03897230000001,
+              15.829793699999998
+            ],
+            [
+              78.03876770000001,
+              15.829793699999998
+            ],
+            [
+              78.03876770000001,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "P100",
+        "survey_no": "200",
+        "plot_no": "PL-100",
+        "recorded_area_sqm": 480,
+        "ward_id": "SYN-W01",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0389877,
+              15.829626300000001
+            ],
+            [
+              78.03919230000001,
+              15.829626300000001
+            ],
+            [
+              78.03919230000001,
+              15.829793699999998
+            ],
+            [
+              78.0389877,
+              15.829793699999998
+            ],
+            [
+              78.0389877,
+              15.829626300000001
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

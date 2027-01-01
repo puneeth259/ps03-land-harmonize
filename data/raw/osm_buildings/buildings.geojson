@@ -1,0 +1,4326 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic_osm_style_buildings",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0001",
+        "building": "yes",
+        "parcel_ref": "P008",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862745,
+              15.8280738
+            ],
+            [
+              78.03867255,
+              15.8280738
+            ],
+            [
+              78.03867255,
+              15.828106199999999
+            ],
+            [
+              78.03862745,
+              15.828106199999999
+            ],
+            [
+              78.03862745,
+              15.8280738
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0002",
+        "building": "yes",
+        "parcel_ref": "P015",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379647,
+              15.828251999999999
+            ],
+            [
+              78.03801530000001,
+              15.828251999999999
+            ],
+            [
+              78.03801530000001,
+              15.828288
+            ],
+            [
+              78.0379647,
+              15.828288
+            ],
+            [
+              78.0379647,
+              15.828251999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0003",
+        "building": "yes",
+        "parcel_ref": "P022",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730195000001,
+              15.8284302
+            ],
+            [
+              78.03735805000001,
+              15.8284302
+            ],
+            [
+              78.03735805000001,
+              15.8284698
+            ],
+            [
+              78.03730195000001,
+              15.8284698
+            ],
+            [
+              78.03730195000001,
+              15.8284302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0004",
+        "building": "yes",
+        "parcel_ref": "P029",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388502,
+              15.8284284
+            ],
+            [
+              78.0388898,
+              15.8284284
+            ],
+            [
+              78.0388898,
+              15.8284716
+            ],
+            [
+              78.0388502,
+              15.8284716
+            ],
+            [
+              78.0388502,
+              15.8284284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0005",
+        "building": "yes",
+        "parcel_ref": "P036",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818745000001,
+              15.8286156
+            ],
+            [
+              78.03823255,
+              15.8286156
+            ],
+            [
+              78.03823255,
+              15.828644399999998
+            ],
+            [
+              78.03818745000001,
+              15.828644399999998
+            ],
+            [
+              78.03818745000001,
+              15.8286156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0006",
+        "building": "yes",
+        "parcel_ref": "P043",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375247,
+              15.8287938
+            ],
+            [
+              78.03757530000001,
+              15.8287938
+            ],
+            [
+              78.03757530000001,
+              15.828826199999998
+            ],
+            [
+              78.0375247,
+              15.828826199999998
+            ],
+            [
+              78.0375247,
+              15.8287938
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0007",
+        "building": "yes",
+        "parcel_ref": "P050",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906195,
+              15.828791999999998
+            ],
+            [
+              78.03911805,
+              15.828791999999998
+            ],
+            [
+              78.03911805,
+              15.828828
+            ],
+            [
+              78.03906195,
+              15.828828
+            ],
+            [
+              78.03906195,
+              15.828791999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0008",
+        "building": "yes",
+        "parcel_ref": "P057",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384102,
+              15.828970199999999
+            ],
+            [
+              78.03844980000001,
+              15.828970199999999
+            ],
+            [
+              78.03844980000001,
+              15.8290098
+            ],
+            [
+              78.0384102,
+              15.8290098
+            ],
+            [
+              78.0384102,
+              15.828970199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0009",
+        "building": "yes",
+        "parcel_ref": "P064",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774745000001,
+              15.8291484
+            ],
+            [
+              78.03779255,
+              15.8291484
+            ],
+            [
+              78.03779255,
+              15.8291916
+            ],
+            [
+              78.03774745000001,
+              15.8291916
+            ],
+            [
+              78.03774745000001,
+              15.8291484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0010",
+        "building": "yes",
+        "parcel_ref": "P071",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03708470000001,
+              15.8293356
+            ],
+            [
+              78.03713530000002,
+              15.8293356
+            ],
+            [
+              78.03713530000002,
+              15.8293644
+            ],
+            [
+              78.03708470000001,
+              15.8293644
+            ],
+            [
+              78.03708470000001,
+              15.8293356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0011",
+        "building": "yes",
+        "parcel_ref": "P078",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862195,
+              15.8293338
+            ],
+            [
+              78.03867805,
+              15.8293338
+            ],
+            [
+              78.03867805,
+              15.829366199999999
+            ],
+            [
+              78.03862195,
+              15.829366199999999
+            ],
+            [
+              78.03862195,
+              15.8293338
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0012",
+        "building": "yes",
+        "parcel_ref": "P085",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379702,
+              15.829512
+            ],
+            [
+              78.03800980000001,
+              15.829512
+            ],
+            [
+              78.03800980000001,
+              15.829548
+            ],
+            [
+              78.0379702,
+              15.829548
+            ],
+            [
+              78.0379702,
+              15.829512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0013",
+        "building": "yes",
+        "parcel_ref": "P092",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730745000001,
+              15.829690199999998
+            ],
+            [
+              78.03735255000001,
+              15.829690199999998
+            ],
+            [
+              78.03735255000001,
+              15.829729799999999
+            ],
+            [
+              78.03730745000001,
+              15.829729799999999
+            ],
+            [
+              78.03730745000001,
+              15.829690199999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0014",
+        "building": "yes",
+        "parcel_ref": "P099",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388447,
+              15.829688399999998
+            ],
+            [
+              78.03889530000001,
+              15.829688399999998
+            ],
+            [
+              78.03889530000001,
+              15.829731599999999
+            ],
+            [
+              78.0388447,
+              15.829731599999999
+            ],
+            [
+              78.0388447,
+              15.829688399999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0015",
+        "building": "yes",
+        "parcel_ref": "P006",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818195000001,
+              15.8280756
+            ],
+            [
+              78.03823805,
+              15.8280756
+            ],
+            [
+              78.03823805,
+              15.828104399999999
+            ],
+            [
+              78.03818195000001,
+              15.828104399999999
+            ],
+            [
+              78.03818195000001,
+              15.8280756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0016",
+        "building": "yes",
+        "parcel_ref": "P013",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375302,
+              15.8282538
+            ],
+            [
+              78.03756980000001,
+              15.8282538
+            ],
+            [
+              78.03756980000001,
+              15.828286199999999
+            ],
+            [
+              78.0375302,
+              15.828286199999999
+            ],
+            [
+              78.0375302,
+              15.8282538
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0017",
+        "building": "yes",
+        "parcel_ref": "P020",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906745,
+              15.828251999999999
+            ],
+            [
+              78.03911255,
+              15.828251999999999
+            ],
+            [
+              78.03911255,
+              15.828288
+            ],
+            [
+              78.03906745,
+              15.828288
+            ],
+            [
+              78.03906745,
+              15.828251999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0018",
+        "building": "yes",
+        "parcel_ref": "P027",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384047,
+              15.8284302
+            ],
+            [
+              78.03845530000001,
+              15.8284302
+            ],
+            [
+              78.03845530000001,
+              15.8284698
+            ],
+            [
+              78.0384047,
+              15.8284698
+            ],
+            [
+              78.0384047,
+              15.8284302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0019",
+        "building": "yes",
+        "parcel_ref": "P034",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774195000001,
+              15.828608399999998
+            ],
+            [
+              78.03779805,
+              15.828608399999998
+            ],
+            [
+              78.03779805,
+              15.828651599999999
+            ],
+            [
+              78.03774195000001,
+              15.828651599999999
+            ],
+            [
+              78.03774195000001,
+              15.828608399999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0020",
+        "building": "yes",
+        "parcel_ref": "P041",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03709020000001,
+              15.8287956
+            ],
+            [
+              78.03712980000002,
+              15.8287956
+            ],
+            [
+              78.03712980000002,
+              15.828824399999998
+            ],
+            [
+              78.03709020000001,
+              15.828824399999998
+            ],
+            [
+              78.03709020000001,
+              15.8287956
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0021",
+        "building": "yes",
+        "parcel_ref": "P048",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862745,
+              15.8287938
+            ],
+            [
+              78.03867255,
+              15.8287938
+            ],
+            [
+              78.03867255,
+              15.828826199999998
+            ],
+            [
+              78.03862745,
+              15.828826199999998
+            ],
+            [
+              78.03862745,
+              15.8287938
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0022",
+        "building": "yes",
+        "parcel_ref": "P055",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379647,
+              15.828971999999998
+            ],
+            [
+              78.03801530000001,
+              15.828971999999998
+            ],
+            [
+              78.03801530000001,
+              15.829008
+            ],
+            [
+              78.0379647,
+              15.829008
+            ],
+            [
+              78.0379647,
+              15.828971999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0023",
+        "building": "yes",
+        "parcel_ref": "P062",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730195000001,
+              15.829150199999999
+            ],
+            [
+              78.03735805000001,
+              15.829150199999999
+            ],
+            [
+              78.03735805000001,
+              15.8291898
+            ],
+            [
+              78.03730195000001,
+              15.8291898
+            ],
+            [
+              78.03730195000001,
+              15.829150199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0024",
+        "building": "yes",
+        "parcel_ref": "P069",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388502,
+              15.8291484
+            ],
+            [
+              78.0388898,
+              15.8291484
+            ],
+            [
+              78.0388898,
+              15.8291916
+            ],
+            [
+              78.0388502,
+              15.8291916
+            ],
+            [
+              78.0388502,
+              15.8291484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0025",
+        "building": "yes",
+        "parcel_ref": "P076",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818745000001,
+              15.8293356
+            ],
+            [
+              78.03823255,
+              15.8293356
+            ],
+            [
+              78.03823255,
+              15.8293644
+            ],
+            [
+              78.03818745000001,
+              15.8293644
+            ],
+            [
+              78.03818745000001,
+              15.8293356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0026",
+        "building": "yes",
+        "parcel_ref": "P083",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375247,
+              15.8295138
+            ],
+            [
+              78.03757530000001,
+              15.8295138
+            ],
+            [
+              78.03757530000001,
+              15.8295462
+            ],
+            [
+              78.0375247,
+              15.8295462
+            ],
+            [
+              78.0375247,
+              15.8295138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0027",
+        "building": "yes",
+        "parcel_ref": "P090",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906195,
+              15.829512
+            ],
+            [
+              78.03911805,
+              15.829512
+            ],
+            [
+              78.03911805,
+              15.829548
+            ],
+            [
+              78.03906195,
+              15.829548
+            ],
+            [
+              78.03906195,
+              15.829512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0028",
+        "building": "yes",
+        "parcel_ref": "P097",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384102,
+              15.829690199999998
+            ],
+            [
+              78.03844980000001,
+              15.829690199999998
+            ],
+            [
+              78.03844980000001,
+              15.829729799999999
+            ],
+            [
+              78.0384102,
+              15.829729799999999
+            ],
+            [
+              78.0384102,
+              15.829690199999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0029",
+        "building": "yes",
+        "parcel_ref": "P004",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774745000001,
+              15.8280684
+            ],
+            [
+              78.03779255,
+              15.8280684
+            ],
+            [
+              78.03779255,
+              15.8281116
+            ],
+            [
+              78.03774745000001,
+              15.8281116
+            ],
+            [
+              78.03774745000001,
+              15.8280684
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0030",
+        "building": "yes",
+        "parcel_ref": "P011",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03708470000001,
+              15.8282556
+            ],
+            [
+              78.03713530000002,
+              15.8282556
+            ],
+            [
+              78.03713530000002,
+              15.8282844
+            ],
+            [
+              78.03708470000001,
+              15.8282844
+            ],
+            [
+              78.03708470000001,
+              15.8282556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0031",
+        "building": "yes",
+        "parcel_ref": "P018",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862195,
+              15.8282538
+            ],
+            [
+              78.03867805,
+              15.8282538
+            ],
+            [
+              78.03867805,
+              15.828286199999999
+            ],
+            [
+              78.03862195,
+              15.828286199999999
+            ],
+            [
+              78.03862195,
+              15.8282538
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0032",
+        "building": "yes",
+        "parcel_ref": "P025",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379702,
+              15.828432
+            ],
+            [
+              78.03800980000001,
+              15.828432
+            ],
+            [
+              78.03800980000001,
+              15.828468
+            ],
+            [
+              78.0379702,
+              15.828468
+            ],
+            [
+              78.0379702,
+              15.828432
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0033",
+        "building": "yes",
+        "parcel_ref": "P032",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730745000001,
+              15.828610199999998
+            ],
+            [
+              78.03735255000001,
+              15.828610199999998
+            ],
+            [
+              78.03735255000001,
+              15.828649799999999
+            ],
+            [
+              78.03730745000001,
+              15.828649799999999
+            ],
+            [
+              78.03730745000001,
+              15.828610199999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0034",
+        "building": "yes",
+        "parcel_ref": "P039",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388447,
+              15.828608399999998
+            ],
+            [
+              78.03889530000001,
+              15.828608399999998
+            ],
+            [
+              78.03889530000001,
+              15.828651599999999
+            ],
+            [
+              78.0388447,
+              15.828651599999999
+            ],
+            [
+              78.0388447,
+              15.828608399999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0035",
+        "building": "yes",
+        "parcel_ref": "P046",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818195000001,
+              15.8287956
+            ],
+            [
+              78.03823805,
+              15.8287956
+            ],
+            [
+              78.03823805,
+              15.828824399999998
+            ],
+            [
+              78.03818195000001,
+              15.828824399999998
+            ],
+            [
+              78.03818195000001,
+              15.8287956
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0036",
+        "building": "yes",
+        "parcel_ref": "P053",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375302,
+              15.8289738
+            ],
+            [
+              78.03756980000001,
+              15.8289738
+            ],
+            [
+              78.03756980000001,
+              15.829006199999998
+            ],
+            [
+              78.0375302,
+              15.829006199999998
+            ],
+            [
+              78.0375302,
+              15.8289738
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0037",
+        "building": "yes",
+        "parcel_ref": "P060",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906745,
+              15.828971999999998
+            ],
+            [
+              78.03911255,
+              15.828971999999998
+            ],
+            [
+              78.03911255,
+              15.829008
+            ],
+            [
+              78.03906745,
+              15.829008
+            ],
+            [
+              78.03906745,
+              15.828971999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0038",
+        "building": "yes",
+        "parcel_ref": "P067",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384047,
+              15.829150199999999
+            ],
+            [
+              78.03845530000001,
+              15.829150199999999
+            ],
+            [
+              78.03845530000001,
+              15.8291898
+            ],
+            [
+              78.0384047,
+              15.8291898
+            ],
+            [
+              78.0384047,
+              15.829150199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0039",
+        "building": "yes",
+        "parcel_ref": "P074",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774195000001,
+              15.8293284
+            ],
+            [
+              78.03779805,
+              15.8293284
+            ],
+            [
+              78.03779805,
+              15.8293716
+            ],
+            [
+              78.03774195000001,
+              15.8293716
+            ],
+            [
+              78.03774195000001,
+              15.8293284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0040",
+        "building": "yes",
+        "parcel_ref": "P081",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03709020000001,
+              15.8295156
+            ],
+            [
+              78.03712980000002,
+              15.8295156
+            ],
+            [
+              78.03712980000002,
+              15.8295444
+            ],
+            [
+              78.03709020000001,
+              15.8295444
+            ],
+            [
+              78.03709020000001,
+              15.8295156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0041",
+        "building": "yes",
+        "parcel_ref": "P088",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862745,
+              15.8295138
+            ],
+            [
+              78.03867255,
+              15.8295138
+            ],
+            [
+              78.03867255,
+              15.8295462
+            ],
+            [
+              78.03862745,
+              15.8295462
+            ],
+            [
+              78.03862745,
+              15.8295138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0042",
+        "building": "yes",
+        "parcel_ref": "P095",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379647,
+              15.829691999999998
+            ],
+            [
+              78.03801530000001,
+              15.829691999999998
+            ],
+            [
+              78.03801530000001,
+              15.829728
+            ],
+            [
+              78.0379647,
+              15.829728
+            ],
+            [
+              78.0379647,
+              15.829691999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0043",
+        "building": "yes",
+        "parcel_ref": "P002",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730195000001,
+              15.828070199999999
+            ],
+            [
+              78.03735805000001,
+              15.828070199999999
+            ],
+            [
+              78.03735805000001,
+              15.8281098
+            ],
+            [
+              78.03730195000001,
+              15.8281098
+            ],
+            [
+              78.03730195000001,
+              15.828070199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0044",
+        "building": "yes",
+        "parcel_ref": "P009",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388502,
+              15.8280684
+            ],
+            [
+              78.0388898,
+              15.8280684
+            ],
+            [
+              78.0388898,
+              15.8281116
+            ],
+            [
+              78.0388502,
+              15.8281116
+            ],
+            [
+              78.0388502,
+              15.8280684
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0045",
+        "building": "yes",
+        "parcel_ref": "P016",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818745000001,
+              15.8282556
+            ],
+            [
+              78.03823255,
+              15.8282556
+            ],
+            [
+              78.03823255,
+              15.8282844
+            ],
+            [
+              78.03818745000001,
+              15.8282844
+            ],
+            [
+              78.03818745000001,
+              15.8282556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0046",
+        "building": "yes",
+        "parcel_ref": "P023",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375247,
+              15.8284338
+            ],
+            [
+              78.03757530000001,
+              15.8284338
+            ],
+            [
+              78.03757530000001,
+              15.8284662
+            ],
+            [
+              78.0375247,
+              15.8284662
+            ],
+            [
+              78.0375247,
+              15.8284338
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0047",
+        "building": "yes",
+        "parcel_ref": "P030",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906195,
+              15.828432
+            ],
+            [
+              78.03911805,
+              15.828432
+            ],
+            [
+              78.03911805,
+              15.828468
+            ],
+            [
+              78.03906195,
+              15.828468
+            ],
+            [
+              78.03906195,
+              15.828432
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0048",
+        "building": "yes",
+        "parcel_ref": "P037",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384102,
+              15.828610199999998
+            ],
+            [
+              78.03844980000001,
+              15.828610199999998
+            ],
+            [
+              78.03844980000001,
+              15.828649799999999
+            ],
+            [
+              78.0384102,
+              15.828649799999999
+            ],
+            [
+              78.0384102,
+              15.828610199999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0049",
+        "building": "yes",
+        "parcel_ref": "P044",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774745000001,
+              15.828788399999999
+            ],
+            [
+              78.03779255,
+              15.828788399999999
+            ],
+            [
+              78.03779255,
+              15.8288316
+            ],
+            [
+              78.03774745000001,
+              15.8288316
+            ],
+            [
+              78.03774745000001,
+              15.828788399999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0050",
+        "building": "yes",
+        "parcel_ref": "P051",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03708470000001,
+              15.8289756
+            ],
+            [
+              78.03713530000002,
+              15.8289756
+            ],
+            [
+              78.03713530000002,
+              15.829004399999999
+            ],
+            [
+              78.03708470000001,
+              15.829004399999999
+            ],
+            [
+              78.03708470000001,
+              15.8289756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0051",
+        "building": "yes",
+        "parcel_ref": "P058",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862195,
+              15.8289738
+            ],
+            [
+              78.03867805,
+              15.8289738
+            ],
+            [
+              78.03867805,
+              15.829006199999998
+            ],
+            [
+              78.03862195,
+              15.829006199999998
+            ],
+            [
+              78.03862195,
+              15.8289738
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0052",
+        "building": "yes",
+        "parcel_ref": "P065",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379702,
+              15.829151999999999
+            ],
+            [
+              78.03800980000001,
+              15.829151999999999
+            ],
+            [
+              78.03800980000001,
+              15.829188
+            ],
+            [
+              78.0379702,
+              15.829188
+            ],
+            [
+              78.0379702,
+              15.829151999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0053",
+        "building": "yes",
+        "parcel_ref": "P072",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730745000001,
+              15.8293302
+            ],
+            [
+              78.03735255000001,
+              15.8293302
+            ],
+            [
+              78.03735255000001,
+              15.8293698
+            ],
+            [
+              78.03730745000001,
+              15.8293698
+            ],
+            [
+              78.03730745000001,
+              15.8293302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0054",
+        "building": "yes",
+        "parcel_ref": "P079",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388447,
+              15.8293284
+            ],
+            [
+              78.03889530000001,
+              15.8293284
+            ],
+            [
+              78.03889530000001,
+              15.8293716
+            ],
+            [
+              78.0388447,
+              15.8293716
+            ],
+            [
+              78.0388447,
+              15.8293284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0055",
+        "building": "yes",
+        "parcel_ref": "P086",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818195000001,
+              15.8295156
+            ],
+            [
+              78.03823805,
+              15.8295156
+            ],
+            [
+              78.03823805,
+              15.8295444
+            ],
+            [
+              78.03818195000001,
+              15.8295444
+            ],
+            [
+              78.03818195000001,
+              15.8295156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0056",
+        "building": "yes",
+        "parcel_ref": "P093",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375302,
+              15.8296938
+            ],
+            [
+              78.03756980000001,
+              15.8296938
+            ],
+            [
+              78.03756980000001,
+              15.829726199999998
+            ],
+            [
+              78.0375302,
+              15.829726199999998
+            ],
+            [
+              78.0375302,
+              15.8296938
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0057",
+        "building": "yes",
+        "parcel_ref": "P100",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906745,
+              15.829691999999998
+            ],
+            [
+              78.03911255,
+              15.829691999999998
+            ],
+            [
+              78.03911255,
+              15.829728
+            ],
+            [
+              78.03906745,
+              15.829728
+            ],
+            [
+              78.03906745,
+              15.829691999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0058",
+        "building": "yes",
+        "parcel_ref": "P007",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384047,
+              15.828070199999999
+            ],
+            [
+              78.03845530000001,
+              15.828070199999999
+            ],
+            [
+              78.03845530000001,
+              15.8281098
+            ],
+            [
+              78.0384047,
+              15.8281098
+            ],
+            [
+              78.0384047,
+              15.828070199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0059",
+        "building": "yes",
+        "parcel_ref": "P014",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774195000001,
+              15.8282484
+            ],
+            [
+              78.03779805,
+              15.8282484
+            ],
+            [
+              78.03779805,
+              15.8282916
+            ],
+            [
+              78.03774195000001,
+              15.8282916
+            ],
+            [
+              78.03774195000001,
+              15.8282484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0060",
+        "building": "yes",
+        "parcel_ref": "P021",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03709020000001,
+              15.8284356
+            ],
+            [
+              78.03712980000002,
+              15.8284356
+            ],
+            [
+              78.03712980000002,
+              15.8284644
+            ],
+            [
+              78.03709020000001,
+              15.8284644
+            ],
+            [
+              78.03709020000001,
+              15.8284356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0061",
+        "building": "yes",
+        "parcel_ref": "P028",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862745,
+              15.8284338
+            ],
+            [
+              78.03867255,
+              15.8284338
+            ],
+            [
+              78.03867255,
+              15.8284662
+            ],
+            [
+              78.03862745,
+              15.8284662
+            ],
+            [
+              78.03862745,
+              15.8284338
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0062",
+        "building": "yes",
+        "parcel_ref": "P035",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379647,
+              15.828611999999998
+            ],
+            [
+              78.03801530000001,
+              15.828611999999998
+            ],
+            [
+              78.03801530000001,
+              15.828648
+            ],
+            [
+              78.0379647,
+              15.828648
+            ],
+            [
+              78.0379647,
+              15.828611999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0063",
+        "building": "yes",
+        "parcel_ref": "P042",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730195000001,
+              15.828790199999998
+            ],
+            [
+              78.03735805000001,
+              15.828790199999998
+            ],
+            [
+              78.03735805000001,
+              15.8288298
+            ],
+            [
+              78.03730195000001,
+              15.8288298
+            ],
+            [
+              78.03730195000001,
+              15.828790199999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0064",
+        "building": "yes",
+        "parcel_ref": "P049",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388502,
+              15.828788399999999
+            ],
+            [
+              78.0388898,
+              15.828788399999999
+            ],
+            [
+              78.0388898,
+              15.8288316
+            ],
+            [
+              78.0388502,
+              15.8288316
+            ],
+            [
+              78.0388502,
+              15.828788399999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0065",
+        "building": "yes",
+        "parcel_ref": "P056",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818745000001,
+              15.8289756
+            ],
+            [
+              78.03823255,
+              15.8289756
+            ],
+            [
+              78.03823255,
+              15.829004399999999
+            ],
+            [
+              78.03818745000001,
+              15.829004399999999
+            ],
+            [
+              78.03818745000001,
+              15.8289756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0066",
+        "building": "yes",
+        "parcel_ref": "P063",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375247,
+              15.8291538
+            ],
+            [
+              78.03757530000001,
+              15.8291538
+            ],
+            [
+              78.03757530000001,
+              15.829186199999999
+            ],
+            [
+              78.0375247,
+              15.829186199999999
+            ],
+            [
+              78.0375247,
+              15.8291538
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0067",
+        "building": "yes",
+        "parcel_ref": "P070",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906195,
+              15.829151999999999
+            ],
+            [
+              78.03911805,
+              15.829151999999999
+            ],
+            [
+              78.03911805,
+              15.829188
+            ],
+            [
+              78.03906195,
+              15.829188
+            ],
+            [
+              78.03906195,
+              15.829151999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0068",
+        "building": "yes",
+        "parcel_ref": "P077",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384102,
+              15.8293302
+            ],
+            [
+              78.03844980000001,
+              15.8293302
+            ],
+            [
+              78.03844980000001,
+              15.8293698
+            ],
+            [
+              78.0384102,
+              15.8293698
+            ],
+            [
+              78.0384102,
+              15.8293302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0069",
+        "building": "yes",
+        "parcel_ref": "P084",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774745000001,
+              15.8295084
+            ],
+            [
+              78.03779255,
+              15.8295084
+            ],
+            [
+              78.03779255,
+              15.8295516
+            ],
+            [
+              78.03774745000001,
+              15.8295516
+            ],
+            [
+              78.03774745000001,
+              15.8295084
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0070",
+        "building": "yes",
+        "parcel_ref": "P091",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03708470000001,
+              15.829695599999999
+            ],
+            [
+              78.03713530000002,
+              15.829695599999999
+            ],
+            [
+              78.03713530000002,
+              15.829724399999998
+            ],
+            [
+              78.03708470000001,
+              15.829724399999998
+            ],
+            [
+              78.03708470000001,
+              15.829695599999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0071",
+        "building": "yes",
+        "parcel_ref": "P098",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862195,
+              15.8296938
+            ],
+            [
+              78.03867805,
+              15.8296938
+            ],
+            [
+              78.03867805,
+              15.829726199999998
+            ],
+            [
+              78.03862195,
+              15.829726199999998
+            ],
+            [
+              78.03862195,
+              15.8296938
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0072",
+        "building": "yes",
+        "parcel_ref": "P005",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379702,
+              15.828071999999999
+            ],
+            [
+              78.03800980000001,
+              15.828071999999999
+            ],
+            [
+              78.03800980000001,
+              15.828108
+            ],
+            [
+              78.0379702,
+              15.828108
+            ],
+            [
+              78.0379702,
+              15.828071999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0073",
+        "building": "yes",
+        "parcel_ref": "P012",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730745000001,
+              15.8282502
+            ],
+            [
+              78.03735255000001,
+              15.8282502
+            ],
+            [
+              78.03735255000001,
+              15.8282898
+            ],
+            [
+              78.03730745000001,
+              15.8282898
+            ],
+            [
+              78.03730745000001,
+              15.8282502
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0074",
+        "building": "yes",
+        "parcel_ref": "P019",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388447,
+              15.8282484
+            ],
+            [
+              78.03889530000001,
+              15.8282484
+            ],
+            [
+              78.03889530000001,
+              15.8282916
+            ],
+            [
+              78.0388447,
+              15.8282916
+            ],
+            [
+              78.0388447,
+              15.8282484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0075",
+        "building": "yes",
+        "parcel_ref": "P026",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818195000001,
+              15.8284356
+            ],
+            [
+              78.03823805,
+              15.8284356
+            ],
+            [
+              78.03823805,
+              15.8284644
+            ],
+            [
+              78.03818195000001,
+              15.8284644
+            ],
+            [
+              78.03818195000001,
+              15.8284356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0076",
+        "building": "yes",
+        "parcel_ref": "P033",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375302,
+              15.8286138
+            ],
+            [
+              78.03756980000001,
+              15.8286138
+            ],
+            [
+              78.03756980000001,
+              15.828646199999998
+            ],
+            [
+              78.0375302,
+              15.828646199999998
+            ],
+            [
+              78.0375302,
+              15.8286138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0077",
+        "building": "yes",
+        "parcel_ref": "P040",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906745,
+              15.828611999999998
+            ],
+            [
+              78.03911255,
+              15.828611999999998
+            ],
+            [
+              78.03911255,
+              15.828648
+            ],
+            [
+              78.03906745,
+              15.828648
+            ],
+            [
+              78.03906745,
+              15.828611999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0078",
+        "building": "yes",
+        "parcel_ref": "P047",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384047,
+              15.828790199999998
+            ],
+            [
+              78.03845530000001,
+              15.828790199999998
+            ],
+            [
+              78.03845530000001,
+              15.8288298
+            ],
+            [
+              78.0384047,
+              15.8288298
+            ],
+            [
+              78.0384047,
+              15.828790199999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0079",
+        "building": "yes",
+        "parcel_ref": "P054",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774195000001,
+              15.828968399999999
+            ],
+            [
+              78.03779805,
+              15.828968399999999
+            ],
+            [
+              78.03779805,
+              15.8290116
+            ],
+            [
+              78.03774195000001,
+              15.8290116
+            ],
+            [
+              78.03774195000001,
+              15.828968399999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0080",
+        "building": "yes",
+        "parcel_ref": "P061",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03709020000001,
+              15.8291556
+            ],
+            [
+              78.03712980000002,
+              15.8291556
+            ],
+            [
+              78.03712980000002,
+              15.829184399999999
+            ],
+            [
+              78.03709020000001,
+              15.829184399999999
+            ],
+            [
+              78.03709020000001,
+              15.8291556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0081",
+        "building": "yes",
+        "parcel_ref": "P068",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862745,
+              15.8291538
+            ],
+            [
+              78.03867255,
+              15.8291538
+            ],
+            [
+              78.03867255,
+              15.829186199999999
+            ],
+            [
+              78.03862745,
+              15.829186199999999
+            ],
+            [
+              78.03862745,
+              15.8291538
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0082",
+        "building": "yes",
+        "parcel_ref": "P075",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379647,
+              15.829331999999999
+            ],
+            [
+              78.03801530000001,
+              15.829331999999999
+            ],
+            [
+              78.03801530000001,
+              15.829368
+            ],
+            [
+              78.0379647,
+              15.829368
+            ],
+            [
+              78.0379647,
+              15.829331999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0083",
+        "building": "yes",
+        "parcel_ref": "P082",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730195000001,
+              15.8295102
+            ],
+            [
+              78.03735805000001,
+              15.8295102
+            ],
+            [
+              78.03735805000001,
+              15.8295498
+            ],
+            [
+              78.03730195000001,
+              15.8295498
+            ],
+            [
+              78.03730195000001,
+              15.8295102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0084",
+        "building": "yes",
+        "parcel_ref": "P089",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388502,
+              15.8295084
+            ],
+            [
+              78.0388898,
+              15.8295084
+            ],
+            [
+              78.0388898,
+              15.8295516
+            ],
+            [
+              78.0388502,
+              15.8295516
+            ],
+            [
+              78.0388502,
+              15.8295084
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0085",
+        "building": "yes",
+        "parcel_ref": "P096",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818745000001,
+              15.829695599999999
+            ],
+            [
+              78.03823255,
+              15.829695599999999
+            ],
+            [
+              78.03823255,
+              15.829724399999998
+            ],
+            [
+              78.03818745000001,
+              15.829724399999998
+            ],
+            [
+              78.03818745000001,
+              15.829695599999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0086",
+        "building": "yes",
+        "parcel_ref": "P003",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375247,
+              15.8280738
+            ],
+            [
+              78.03757530000001,
+              15.8280738
+            ],
+            [
+              78.03757530000001,
+              15.828106199999999
+            ],
+            [
+              78.0375247,
+              15.828106199999999
+            ],
+            [
+              78.0375247,
+              15.8280738
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0087",
+        "building": "yes",
+        "parcel_ref": "P010",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906195,
+              15.828071999999999
+            ],
+            [
+              78.03911805,
+              15.828071999999999
+            ],
+            [
+              78.03911805,
+              15.828108
+            ],
+            [
+              78.03906195,
+              15.828108
+            ],
+            [
+              78.03906195,
+              15.828071999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0088",
+        "building": "yes",
+        "parcel_ref": "P017",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384102,
+              15.8282502
+            ],
+            [
+              78.03844980000001,
+              15.8282502
+            ],
+            [
+              78.03844980000001,
+              15.8282898
+            ],
+            [
+              78.0384102,
+              15.8282898
+            ],
+            [
+              78.0384102,
+              15.8282502
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0089",
+        "building": "yes",
+        "parcel_ref": "P024",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774745000001,
+              15.8284284
+            ],
+            [
+              78.03779255,
+              15.8284284
+            ],
+            [
+              78.03779255,
+              15.8284716
+            ],
+            [
+              78.03774745000001,
+              15.8284716
+            ],
+            [
+              78.03774745000001,
+              15.8284284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0090",
+        "building": "yes",
+        "parcel_ref": "P031",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03708470000001,
+              15.8286156
+            ],
+            [
+              78.03713530000002,
+              15.8286156
+            ],
+            [
+              78.03713530000002,
+              15.828644399999998
+            ],
+            [
+              78.03708470000001,
+              15.828644399999998
+            ],
+            [
+              78.03708470000001,
+              15.8286156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0091",
+        "building": "yes",
+        "parcel_ref": "P038",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862195,
+              15.8286138
+            ],
+            [
+              78.03867805,
+              15.8286138
+            ],
+            [
+              78.03867805,
+              15.828646199999998
+            ],
+            [
+              78.03862195,
+              15.828646199999998
+            ],
+            [
+              78.03862195,
+              15.8286138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0092",
+        "building": "yes",
+        "parcel_ref": "P045",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379702,
+              15.828791999999998
+            ],
+            [
+              78.03800980000001,
+              15.828791999999998
+            ],
+            [
+              78.03800980000001,
+              15.828828
+            ],
+            [
+              78.0379702,
+              15.828828
+            ],
+            [
+              78.0379702,
+              15.828791999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0093",
+        "building": "yes",
+        "parcel_ref": "P052",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730745000001,
+              15.828970199999999
+            ],
+            [
+              78.03735255000001,
+              15.828970199999999
+            ],
+            [
+              78.03735255000001,
+              15.8290098
+            ],
+            [
+              78.03730745000001,
+              15.8290098
+            ],
+            [
+              78.03730745000001,
+              15.828970199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0094",
+        "building": "yes",
+        "parcel_ref": "P059",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388447,
+              15.828968399999999
+            ],
+            [
+              78.03889530000001,
+              15.828968399999999
+            ],
+            [
+              78.03889530000001,
+              15.8290116
+            ],
+            [
+              78.0388447,
+              15.8290116
+            ],
+            [
+              78.0388447,
+              15.828968399999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0095",
+        "building": "yes",
+        "parcel_ref": "P066",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818195000001,
+              15.8291556
+            ],
+            [
+              78.03823805,
+              15.8291556
+            ],
+            [
+              78.03823805,
+              15.829184399999999
+            ],
+            [
+              78.03818195000001,
+              15.829184399999999
+            ],
+            [
+              78.03818195000001,
+              15.8291556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0096",
+        "building": "yes",
+        "parcel_ref": "P073",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375302,
+              15.8293338
+            ],
+            [
+              78.03756980000001,
+              15.8293338
+            ],
+            [
+              78.03756980000001,
+              15.829366199999999
+            ],
+            [
+              78.0375302,
+              15.829366199999999
+            ],
+            [
+              78.0375302,
+              15.8293338
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0097",
+        "building": "yes",
+        "parcel_ref": "P080",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906745,
+              15.829331999999999
+            ],
+            [
+              78.03911255,
+              15.829331999999999
+            ],
+            [
+              78.03911255,
+              15.829368
+            ],
+            [
+              78.03906745,
+              15.829368
+            ],
+            [
+              78.03906745,
+              15.829331999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0098",
+        "building": "yes",
+        "parcel_ref": "P087",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384047,
+              15.8295102
+            ],
+            [
+              78.03845530000001,
+              15.8295102
+            ],
+            [
+              78.03845530000001,
+              15.8295498
+            ],
+            [
+              78.0384047,
+              15.8295498
+            ],
+            [
+              78.0384047,
+              15.8295102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0099",
+        "building": "yes",
+        "parcel_ref": "P094",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774195000001,
+              15.829688399999998
+            ],
+            [
+              78.03779805,
+              15.829688399999998
+            ],
+            [
+              78.03779805,
+              15.829731599999999
+            ],
+            [
+              78.03774195000001,
+              15.829731599999999
+            ],
+            [
+              78.03774195000001,
+              15.829688399999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0100",
+        "building": "yes",
+        "parcel_ref": "P001",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03709020000001,
+              15.8280756
+            ],
+            [
+              78.03712980000002,
+              15.8280756
+            ],
+            [
+              78.03712980000002,
+              15.828104399999999
+            ],
+            [
+              78.03709020000001,
+              15.828104399999999
+            ],
+            [
+              78.03709020000001,
+              15.8280756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0101",
+        "building": "yes",
+        "parcel_ref": "P008",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862745,
+              15.8280738
+            ],
+            [
+              78.03867255,
+              15.8280738
+            ],
+            [
+              78.03867255,
+              15.828106199999999
+            ],
+            [
+              78.03862745,
+              15.828106199999999
+            ],
+            [
+              78.03862745,
+              15.8280738
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0102",
+        "building": "yes",
+        "parcel_ref": "P015",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379647,
+              15.828251999999999
+            ],
+            [
+              78.03801530000001,
+              15.828251999999999
+            ],
+            [
+              78.03801530000001,
+              15.828288
+            ],
+            [
+              78.0379647,
+              15.828288
+            ],
+            [
+              78.0379647,
+              15.828251999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0103",
+        "building": "yes",
+        "parcel_ref": "P022",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730195000001,
+              15.8284302
+            ],
+            [
+              78.03735805000001,
+              15.8284302
+            ],
+            [
+              78.03735805000001,
+              15.8284698
+            ],
+            [
+              78.03730195000001,
+              15.8284698
+            ],
+            [
+              78.03730195000001,
+              15.8284302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0104",
+        "building": "yes",
+        "parcel_ref": "P029",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388502,
+              15.8284284
+            ],
+            [
+              78.0388898,
+              15.8284284
+            ],
+            [
+              78.0388898,
+              15.8284716
+            ],
+            [
+              78.0388502,
+              15.8284716
+            ],
+            [
+              78.0388502,
+              15.8284284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0105",
+        "building": "yes",
+        "parcel_ref": "P036",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818745000001,
+              15.8286156
+            ],
+            [
+              78.03823255,
+              15.8286156
+            ],
+            [
+              78.03823255,
+              15.828644399999998
+            ],
+            [
+              78.03818745000001,
+              15.828644399999998
+            ],
+            [
+              78.03818745000001,
+              15.8286156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0106",
+        "building": "yes",
+        "parcel_ref": "P043",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375247,
+              15.8287938
+            ],
+            [
+              78.03757530000001,
+              15.8287938
+            ],
+            [
+              78.03757530000001,
+              15.828826199999998
+            ],
+            [
+              78.0375247,
+              15.828826199999998
+            ],
+            [
+              78.0375247,
+              15.8287938
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0107",
+        "building": "yes",
+        "parcel_ref": "P050",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906195,
+              15.828791999999998
+            ],
+            [
+              78.03911805,
+              15.828791999999998
+            ],
+            [
+              78.03911805,
+              15.828828
+            ],
+            [
+              78.03906195,
+              15.828828
+            ],
+            [
+              78.03906195,
+              15.828791999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0108",
+        "building": "yes",
+        "parcel_ref": "P057",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384102,
+              15.828970199999999
+            ],
+            [
+              78.03844980000001,
+              15.828970199999999
+            ],
+            [
+              78.03844980000001,
+              15.8290098
+            ],
+            [
+              78.0384102,
+              15.8290098
+            ],
+            [
+              78.0384102,
+              15.828970199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0109",
+        "building": "yes",
+        "parcel_ref": "P064",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774745000001,
+              15.8291484
+            ],
+            [
+              78.03779255,
+              15.8291484
+            ],
+            [
+              78.03779255,
+              15.8291916
+            ],
+            [
+              78.03774745000001,
+              15.8291916
+            ],
+            [
+              78.03774745000001,
+              15.8291484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0110",
+        "building": "yes",
+        "parcel_ref": "P071",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03708470000001,
+              15.8293356
+            ],
+            [
+              78.03713530000002,
+              15.8293356
+            ],
+            [
+              78.03713530000002,
+              15.8293644
+            ],
+            [
+              78.03708470000001,
+              15.8293644
+            ],
+            [
+              78.03708470000001,
+              15.8293356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0111",
+        "building": "yes",
+        "parcel_ref": "P078",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03862195,
+              15.8293338
+            ],
+            [
+              78.03867805,
+              15.8293338
+            ],
+            [
+              78.03867805,
+              15.829366199999999
+            ],
+            [
+              78.03862195,
+              15.829366199999999
+            ],
+            [
+              78.03862195,
+              15.8293338
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0112",
+        "building": "yes",
+        "parcel_ref": "P085",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0379702,
+              15.829512
+            ],
+            [
+              78.03800980000001,
+              15.829512
+            ],
+            [
+              78.03800980000001,
+              15.829548
+            ],
+            [
+              78.0379702,
+              15.829548
+            ],
+            [
+              78.0379702,
+              15.829512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0113",
+        "building": "yes",
+        "parcel_ref": "P092",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03730745000001,
+              15.829690199999998
+            ],
+            [
+              78.03735255000001,
+              15.829690199999998
+            ],
+            [
+              78.03735255000001,
+              15.829729799999999
+            ],
+            [
+              78.03730745000001,
+              15.829729799999999
+            ],
+            [
+              78.03730745000001,
+              15.829690199999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0114",
+        "building": "yes",
+        "parcel_ref": "P099",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0388447,
+              15.829688399999998
+            ],
+            [
+              78.03889530000001,
+              15.829688399999998
+            ],
+            [
+              78.03889530000001,
+              15.829731599999999
+            ],
+            [
+              78.0388447,
+              15.829731599999999
+            ],
+            [
+              78.0388447,
+              15.829688399999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0115",
+        "building": "yes",
+        "parcel_ref": "P006",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03818195000001,
+              15.8280756
+            ],
+            [
+              78.03823805,
+              15.8280756
+            ],
+            [
+              78.03823805,
+              15.828104399999999
+            ],
+            [
+              78.03818195000001,
+              15.828104399999999
+            ],
+            [
+              78.03818195000001,
+              15.8280756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0116",
+        "building": "yes",
+        "parcel_ref": "P013",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0375302,
+              15.8282538
+            ],
+            [
+              78.03756980000001,
+              15.8282538
+            ],
+            [
+              78.03756980000001,
+              15.828286199999999
+            ],
+            [
+              78.0375302,
+              15.828286199999999
+            ],
+            [
+              78.0375302,
+              15.8282538
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0117",
+        "building": "yes",
+        "parcel_ref": "P020",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03906745,
+              15.828251999999999
+            ],
+            [
+              78.03911255,
+              15.828251999999999
+            ],
+            [
+              78.03911255,
+              15.828288
+            ],
+            [
+              78.03906745,
+              15.828288
+            ],
+            [
+              78.03906745,
+              15.828251999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0118",
+        "building": "yes",
+        "parcel_ref": "P027",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0384047,
+              15.8284302
+            ],
+            [
+              78.03845530000001,
+              15.8284302
+            ],
+            [
+              78.03845530000001,
+              15.8284698
+            ],
+            [
+              78.0384047,
+              15.8284698
+            ],
+            [
+              78.0384047,
+              15.8284302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0119",
+        "building": "yes",
+        "parcel_ref": "P034",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03774195000001,
+              15.828608399999998
+            ],
+            [
+              78.03779805,
+              15.828608399999998
+            ],
+            [
+              78.03779805,
+              15.828651599999999
+            ],
+            [
+              78.03774195000001,
+              15.828651599999999
+            ],
+            [
+              78.03774195000001,
+              15.828608399999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-OSM-0120",
+        "building": "yes",
+        "parcel_ref": "P041",
+        "data_status": "SYNTHETIC_OSM_STYLE_NOT_REAL_OSM"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.03709020000001,
+              15.8287956
+            ],
+            [
+              78.03712980000002,
+              15.8287956
+            ],
+            [
+              78.03712980000002,
+              15.828824399999998
+            ],
+            [
+              78.03709020000001,
+              15.828824399999998
+            ],
+            [
+              78.03709020000001,
+              15.8287956
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

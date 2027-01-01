@@ -1,0 +1,9 @@
+layer,relative_file,contents,status
+ward_boundary,cadastral/ward_boundary.geojson,1 polygon,SYNTHETIC_NOT_OFFICIAL
+cadastral,cadastral/parcel_boundaries.geojson,100 polygons,SYNTHETIC_NOT_OFFICIAL
+cadastral,cadastral/parcel_attributes.csv,100 rows,SYNTHETIC_NOT_OFFICIAL
+OSM buildings,osm_buildings/buildings.geojson,120 polygons,SYNTHETIC_OSM_STYLE_NOT_REAL_OSM
+Google Open Buildings style,google_open_buildings/buildings.geojson,120 polygons,SYNTHETIC_NOT_GOOGLE_DATA
+land register,land_register/sample_land_register.csv,103 rows,SYNTHETIC_SAMPLE
+Sentinel-2 style raster,sentinel2/synthetic_satellite_style_rgb.png,512x512 RGB,SYNTHETIC_NOT_SENTINEL2
+Sentinel-2 style raster,sentinel2/synthetic_satellite_style.tif,512x512 4-band GeoTIFF,SYNTHETIC_NOT_SENTINEL2

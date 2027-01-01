@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic_ward_boundary",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "SYN-W01",
+        "ward_name": "Synthetic Ward 01",
+        "study_area_note": "Illustrative area near Kurnool; NOT an official ward",
+        "data_status": "SYNTHETIC_NOT_OFFICIAL",
+        "crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.037,
+              15.828
+            ],
+            [
+              78.03920000000001,
+              15.828
+            ],
+            [
+              78.03920000000001,
+              15.829799999999999
+            ],
+            [
+              78.037,
+              15.829799999999999
+            ],
+            [
+              78.037,
+              15.828
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
